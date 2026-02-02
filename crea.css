@@ -1,0 +1,75 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    margin-top: 150px;
+   position: relative;
+   left: 35%;
+   
+}
+.word1{
+    font-size: 40px;
+    color: #222936;
+}
+.word2{
+    font-size: 13px;
+    color: #5977ad;
+    margin-top: 20px;
+}
+.in1{
+    font-size: 13px;
+    color: #666d7c;
+    font-weight: bold;
+}
+.pa1{
+    color: red;
+}
+#input1{
+    border: 1px solid  #ebebeb;
+    border-radius: 10px;
+    background-color: #ebebeb;
+    margin: 10px 0px 50px 0px;
+    padding: 18px 150px 18px 150px;
+}
+
+.bu1{
+    border: 1px solid  #558fe4;
+    border-radius: 10px;
+    background-color: #558fe4;
+    color: white;
+     margin: 0px 0px 50px 0px;
+    padding: 18px 167px 18px 161px;
+    font-weight: bold;
+}
+.bu1:hover{
+    cursor: pointer;
+}
+.word3{
+    position: relative;
+    left: 16%;
+    color: #0d76e3;
+    font-weight: bold;
+    
+}
+@media screen and (max-width: 644px) {
+
+}
+@media screen and (max-width: 740px) {
+
+}
+@media screen and (max-width: 768px) {
+
+}
+@media screen and (max-width: 992px) {
+
+}
+@media screen and (max-width: 1200px) {
+
+}
+
